@@ -219,7 +219,7 @@ Hangnails are not generally a reliable sign of vitamin deficiency. Taking biotin
 
 ### Helpful Hangnail Care: What to Do and What to Avoid
 
-| Do                                    | Avoid                                  |
+| **Do**                                | **Avoid**                              |
 | ------------------------------------- | -------------------------------------- |
 | Wash the area gently                  | Pulling or biting the hangnail         |
 | Trim only loose skin with clean tools | Cutting deeply into attached skin      |
