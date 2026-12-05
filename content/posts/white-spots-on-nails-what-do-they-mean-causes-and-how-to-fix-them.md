@@ -71,7 +71,7 @@ You might not notice the injury when it happens. The white mark can become visib
 
 **What to do**: Small injury-related spots usually need no special treatment. Avoid picking or aggressively filing the nail and allow the mark to grow out naturally.
 
-For gentler everyday care, see our guide to "How to fix dry cuticles 5 easy steps for soft & beautiful cuticles" (https\://www\.nailblissbs.com/nail-care-tips/how-to-fix-dry-cuticles-5-easy-steps-for-soft-healthy-and-beautiful-cuticles).
+For gentler everyday care, see our guide to "How to fix dry cuticles 5 easy steps for soft & beautiful cuticles" [https://www.nailblissbs.com/nail-care-tips/how-to-fix-dry-cuticles-5-easy-steps-for-soft-healthy-and-beautiful-cuticles](https://www.nailblissbs.com/nail-care-tips/how-to-fix-dry-cuticles-5-easy-steps-for-soft-healthy-and-beautiful-cuticles)
 
 ### 2. Nutritional Deficiencies
 
@@ -121,7 +121,9 @@ Sometimes this damage creates rough, white-looking patches called keratin granul
 
 **What to do**: Avoid scraping or peeling polish, reduce aggressive filing, and allow damaged nails time without artificial enhancements.
 
-If your nails feel weak after acrylic removal, read our guide on "how to care for nails after acrylics" ([https://www.nailblissbs.com/nail-care-tips/how-to-care-for-nails-after-acrylics-7-steps-to-repair-strong-healthy-nails](https://www.nailblissbs.com/nail-care-tips/how-to-care-for-nails-after-acrylics-7-steps-to-repair-strong-healthy-nails)).
+If your nails feel weak after acrylic removal, read our guide on "how to care for nails after acrylics"
+
+&#x20;[https://www.nailblissbs.com/nail-care-tips/how-to-care-for-nails-after-acrylics-7-steps-to-repair-strong-healthy-nails](https://www.nailblissbs.com/nail-care-tips/how-to-care-for-nails-after-acrylics-7-steps-to-repair-strong-healthy-nails)
 
 ## What Do Different White Nail Marks Mean?
 
