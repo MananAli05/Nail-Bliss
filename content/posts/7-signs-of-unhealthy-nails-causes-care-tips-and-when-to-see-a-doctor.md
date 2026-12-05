@@ -335,6 +335,6 @@ Protect your nails from harsh products, avoid aggressive manicures, moisturize y
 
 Healthy nail care starts with gentle daily habits and knowing when to seek professional advice.
 
-For more nail-care guidance, read our related article: "Coconut Oil for Nail Care: Benefits and Tips for Strong, Healthy Nails" ([https://www.nailblissbs.com/nail-care-tips/coconut-oil-for-nail-care-benefits-and-tips-for-strong-healthy-nails](https://www.nailblissbs.com/nail-care-tips/coconut-oil-for-nail-care-benefits-and-tips-for-strong-healthy-nails)).
+For more nail-care guidance, read our related article: "Coconut Oil for Nail Care: Benefits and Tips for Strong, Healthy Nails" ([https://www.nailblissbs.com/nail-care-tips/coconut-oil-for-nail-care-benefits-uses-and-safe-tips](https://www.nailblissbs.com/nail-care-tips/coconut-oil-for-nail-care-benefits-uses-and-safe-tips)).
 
 **Disclaimer**: This article is for general nail-care information only and is not medical advice. Nail changes can have several possible causes. Consult a qualified healthcare professional or dermatologist for persistent, painful, or unexplained nail problems.\\
