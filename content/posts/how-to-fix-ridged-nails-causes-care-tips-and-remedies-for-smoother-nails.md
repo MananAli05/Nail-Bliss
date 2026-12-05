@@ -245,7 +245,9 @@ Avoid aggressive buffing. It can thin and weaken the nail plate. If you want a s
 
 Nail polish itself is not necessarily the cause of ridges. However, repeated harsh removal, peeling products, and excessive filing can damage nails. Gentle application and removal practices are important.
 
-**You may also like**: "**Hangnails: Causes and How to Prevent Them for Smooth, Healthy Nails**" (https\://www\.nailblissbs.com/nail-care-tips/hangnails-causes-safe-treatment-and-how-to-prevent-them)
+**You may also like**: "**Hangnails: Causes and How to Prevent Them for Smooth, Healthy Nails**"&#x20;
+
+[https://www.nailblissbs.com/nail-care-tips/hangnails-causes-safe-treatment-and-how-to-prevent-them](https://www.nailblissbs.com/nail-care-tips/hangnails-causes-safe-treatment-and-how-to-prevent-them)
 
 ## How long does it take for nail ridges to grow out?
 
