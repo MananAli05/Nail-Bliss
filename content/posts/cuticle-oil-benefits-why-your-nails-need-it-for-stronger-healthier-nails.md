@@ -149,6 +149,10 @@ Cuticle oil is a simple way to care for dry cuticles and keep the skin around yo
 
 You don’t need an expensive routine—consistent, gentle care is often the most useful place to start.
 
-Also try our related Nail Care Guide:
+&#x20;**Also try our related Nail Care Guide:**
 
-\- How to Fix Dry Cuticles: 5 Easy Steps for Soft, Healthy & Beautiful Cuticles
+* &#x20;How to Fix Dry Cuticles: 5 Easy Steps for&#x20;
+
+Soft, Healthy & Beautiful&#x20;
+
+[https://www.nailblissbs.com/nail-care-tips/how-to-fix-dry-cuticles-5-easy-steps-for-soft-healthy-and-beautiful-cuticles](https://www.nailblissbs.com/nail-care-tips/how-to-fix-dry-cuticles-5-easy-steps-for-soft-healthy-and-beautiful-cuticles)
