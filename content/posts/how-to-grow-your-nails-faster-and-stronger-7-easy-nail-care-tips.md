@@ -57,7 +57,7 @@ Biotin supplements aren't necessary for everyone. Taking supplements without a d
 
 If your nails are unusually weak and you also experience fatigue or other symptoms, speak with a healthcare professional about possible nutritional deficiencies.
 
-You can also read our guide to "10 Foods for Healthy Nails: A Balanced Diet for Stronger-Looking Nails"  for more ideas.
+You can also read our guide to "[10 Foods for Healthy Nails: A Balanced Diet for Stronger-Looking Nails](https://www.nailblissbs.com/nail-care-tips/10-foods-for-healthy-nails-a-balanced-diet-for-stronger-looking-nails)"  for more ideas.
 
 ## 3. File Your Nails Gently
 
@@ -77,7 +77,7 @@ Round, oval, and softly squared shapes are practical choices for natural nails b
 
 If your nails are already peeling, avoid excessive filing and give them time to recover.
 
-For inspiration, explore our guide to "Beautiful Natural Nail Shapes for Everyday Manicures"&#x20;
+For inspiration, explore our guide to "[Beautiful Natural Nail Shapes for Everyday Manicures](https://www.nailblissbs.com/nail-shapes/7-nail-shapes-explained-find-your-perfect-match)"&#x20;
 
 ## 4. Protect Your Nails During Household Chores
 
