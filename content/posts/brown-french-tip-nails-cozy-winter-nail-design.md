@@ -142,7 +142,7 @@ With proper care, your brown French tips can last 7 to 10 days without chipping.
 
 Brown French tips are truly an all-season manicure.
 
-For more brown & cat eye nail designs visit our 10 cat eye nail designs for your next manicure.&#x20;
+For more brown & cat eye nail designs visit our [10 cat eye nail designs for your next manicure.](https://www.nailblissbs.com/nail-designs/10-cat-eye-nail-designs-for-your-next-manicure)&#x20;
 
 ## Frequently Asked Questions - FAQs
 
