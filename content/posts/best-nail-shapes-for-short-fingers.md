@@ -10,6 +10,7 @@ image: /images/posts/best-nail-shapes-for-short-fingers/image.jpg
 imageAlt: >-
   Five nude pink nail shapes for short fingers: almond, oval, squoval, ballerina
   and soft square
+cover: /images/posts/best-nail-shapes-for-short-fingers/cover.jpg
 pinDescription: >-
   Best nail shapes for short fingers! Almond, oval, squoval, ballerina and soft
   square nails that make your fingers look longer and slimmer.
