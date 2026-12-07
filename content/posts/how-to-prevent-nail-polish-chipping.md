@@ -4,7 +4,7 @@ category: nail-care-tips
 description: >-
   Tired of chipped polish after two days? Follow these 7 simple steps, from nail
   prep to top coat, to make your at-home manicure last up to a week or longer.
-date: 2026-10-13
+date: 2026-12-07
 image: /images/posts/how-to-prevent-nail-polish-chipping/image.jpg
 imageAlt: >-
   Pink almond nails with tiny white flowers, with a 7-step guide on how to
