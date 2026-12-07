@@ -5,7 +5,7 @@ description: >-
   Learn 7 common signs of unhealthy nails, including ridges, white spots,
   peeling, yellowing and brittleness. Understand possible causes, gentle
   nail-care steps and when nail changes need medical attention.
-date: 2026-11-21
+date: 2026-12-05
 image: >-
   /images/posts/7-signs-of-unhealthy-nails-causes-care-tips-and-when-to-see-a-doctor/image.jpg
 imageAlt: >-
@@ -274,6 +274,8 @@ Nails need adequate nutrition to grow normally. Include a variety of protein-ric
 
 Eggs, lentils, beans, dairy products, fish, nuts, and leafy vegetables can all contribute to a balanced diet. However, no single food or supplement can guarantee stronger nails.
 
+For balanced diet tips visit our guide to "[Balanced diet for healtheir & stronger nails](https://www.nailblissbs.com/nail-care-tips/10-foods-for-healthy-nails-a-balanced-diet-for-stronger-looking-nails)"
+
 ### 7. Avoid Biting and Picking
 
 Biting nails or pulling at loose skin can injure the nail and surrounding tissue. Keep a nail file and clean clippers available so you can manage rough edges safely.
@@ -335,6 +337,6 @@ Protect your nails from harsh products, avoid aggressive manicures, moisturize y
 
 Healthy nail care starts with gentle daily habits and knowing when to seek professional advice.
 
-For more nail-care guidance, read our related article: "Coconut Oil for Nail Care: Benefits and Tips for Strong, Healthy Nails" ([https://www.nailblissbs.com/nail-care-tips/coconut-oil-for-nail-care-benefits-uses-and-safe-tips](https://www.nailblissbs.com/nail-care-tips/coconut-oil-for-nail-care-benefits-uses-and-safe-tips)).
+For more nail-care guidance, read our related article: "[Coconut Oil for Nail Care: Benefits and Tips for Strong, Healthy Nails]([https://www.nailblissbs.com/nail-care-tips/coconut-oil-for-nail-care-benefits-uses-and-safe-tips]\(https://www.nailblissbs.com/nail-care-tips/coconut-oil-for-nail-care-benefits-uses-and-safe-tips\))"&#x20;
 
 **Disclaimer**: This article is for general nail-care information only and is not medical advice. Nail changes can have several possible causes. Consult a qualified healthcare professional or dermatologist for persistent, painful, or unexplained nail problems.\\
