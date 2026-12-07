@@ -313,11 +313,9 @@ Food is one part of nail health. Everyday habits can also help protect your nail
 
 7\. Avoid picking polish: Peeling off polish or artificial nail products can damage the surface of your natural nails.
 
-For more everyday moisturizing advice, read our guide: "Best Hand Creams for Soft Hands and Nails"
+For more everyday moisturizing advice, read our guide: "[Best Hand Creams for Soft Hands and Nails](https://www.nailblissbs.com/nail-care-tips/5-best-hand-creams-for-soft-hands-and-healthy-looking-nails)"
 
-&#x20;[https://www.nailblissbs.com/nail-care-tips/5-best-hand-creams-for-soft-hands-and-healthy-looking-nails](https://www.nailblissbs.com/nail-care-tips/5-best-hand-creams-for-soft-hands-and-healthy-looking-nails)
-
-### top-picks-for-beautifull and healthy nails?
+## &#x20;**top-picks-for-beautifull and healthy nails?**
 
 Eggs, salmon, spinach, almonds, pumpkin seeds, berries, avocados, sweet potatoes, Greek yogurt, and oats can all contribute useful nutrients to a balanced diet. They provide protein, healthy fats, vitamins, minerals, and fiber that support overall health.
 
