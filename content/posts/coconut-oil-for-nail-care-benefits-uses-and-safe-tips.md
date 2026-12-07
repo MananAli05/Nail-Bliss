@@ -4,7 +4,7 @@ category: nail-care-tips
 description: >-
   Discover how coconut oil can moisturize dry cuticles and support a simple nail
   care routine. Learn safe ways to use it and what it cannot do.
-date: 2026-11-21
+date: 2026-12-05
 image: /images/posts/coconut-oil-for-nail-care-benefits-uses-and-safe-tips/image.jpg
 imageAlt: >-
   Close-up of pink nails with white flower nail art beside a small jar of
