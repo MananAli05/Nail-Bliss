@@ -5,7 +5,7 @@ description: >-
   Discover 10 nutrient-rich foods that support overall health and normal nail
   growth. Learn what to eat, how to build balanced meals, and when nail changes
   may need medical attention.
-date: 2026-11-21
+date: 2026-12-05
 image: >-
   /images/posts/10-foods-for-healthy-nails-a-balanced-diet-for-stronger-looking-nails/image.jpg
 imageAlt: >-
