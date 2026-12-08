@@ -124,7 +124,7 @@ For **deeper skin tones**, warm rose or peachy pink shades can look beautiful. F
 
 **There's no need to follow one exact color rule. Choose the pink you feel happiest wearing.**
 
-If you love soft, natural-looking manicures, you might also like our "Milky Pink Nails" ([https://www.nailblissbs.com/](https://www.nailblissbs.com/)) inspiration. They're another pretty option when you want something simple but polished.
+If you love soft, natural-looking manicures, you might also like our "[Milky Pink Nails](https://www.nailblissbs.com/nail-beauty/milky-pink-nails)"  inspiration. They're another pretty option when you want something simple but polished.
 
 ## When Can You Wear These Nails?
 
