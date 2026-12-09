@@ -4,7 +4,7 @@ category: nail-beauty
 description: >-
   Liquid gold chrome nails with molten gold tips, nude base and crystal stars. A
   luxurious, elegant nail design perfect for weddings, parties and New Year.
-date: 2026-11-10
+date: 2026-12-09
 image: >-
   /images/posts/liquid-gold-chrome-nails-molten-gold-french-nail-design/image.png
 imageAlt: Liquid gold chrome nails with molten gold tips and crystal stars
