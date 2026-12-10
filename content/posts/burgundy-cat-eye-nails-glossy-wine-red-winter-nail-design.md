@@ -73,7 +73,7 @@ If you prefer clean manicures, burgundy cat eye nails are an excellent option.
 
 The magnetic shimmer provides enough detail on its own. You can keep every nail the same color and still have a manicure that looks thoughtfully designed.
 
-For another magnetic manicure with a different mood, explore our "Amethyst Cat Eye Nails" featuring a dreamy purple-inspired aesthetic.
+For another magnetic manicure with a different mood, explore our "[Amethyst Cat Eye Nails](https://www.nailblissbs.com/nail-beauty/amethyst-cat-eye-nails-purple-crystal-flower-nail-design)" featuring a dreamy purple-inspired aesthetic.
 
 ## Choosing the Right Burgundy Cat Eye Finish
 
