@@ -185,4 +185,6 @@ Whether you prefer short square nails, long almond tips, simple accent flowers, 
 At **Nail Bliss**, we love nail ideas that combine simple colors with thoughtful details. **Save this manicure as inspiration for your next salon appointment or try creating your own little floral design at home.**\
 Also Try our " [chocolate brown nails](https://www.nailblissbs.com/nail-beauty/chocolate-brown-nails) "  easy & simple to wear manicure!&#x20;
 
+
+
 #### Written by the Nail Bliss Editorial Team
