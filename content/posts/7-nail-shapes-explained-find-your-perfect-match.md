@@ -123,7 +123,7 @@ Short nails can look polished and stylish without extensions. Round, oval, and s
 
 Try glossy neutrals, micro-French tips, tiny floral details, or chrome finishes to add interest without needing extra length.
 
-If you have petite hands, explore "[Nail Shapes for Small Hands: 5 Flattering Styles to Try](https://www.nailblissbs.com/nail-care-tips/best-nail-shapes-for-short-fingers)" for more inspiration.
+If you have petite hands, explore "[Nail Shapes for Small Hands: 5 Flattering Styles to Try](https://www.nailblissbs.com/nail-shapes/nail-shapes-for-small-hands-5-flattering-styles-to-try)" for more inspiration.
 
 ## Which Shapes Work Best for Long Nails?
 
