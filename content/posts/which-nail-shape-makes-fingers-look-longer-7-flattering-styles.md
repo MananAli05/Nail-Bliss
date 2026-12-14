@@ -240,7 +240,7 @@ Pearl chrome adds a subtle reflective finish that catches the light.
 
 It looks especially beautiful on tapered nail shapes when you want something elegant without complicated nail art.
 
-If you're interested in softer manicure colours, explore our "Milky Pink Nails: The Clean Girl Manicure That Goes With Everything"  inspiration.
+If you're interested in softer manicure colours, explore our "[Milky Pink Nails: The Clean Girl Manicure That Goes With Everything](https://www.nailblissbs.com/nail-beauty/milky-pink-nails)"  inspiration.
 
 ## Nail Art Ideas That Complement Longer-Looking Nails
 
