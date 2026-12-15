@@ -4,7 +4,7 @@ category: nail-shapes
 description: >-
   Discover nail shapes that create a longer-looking finger appearance, including
   almond, oval, stiletto, coffin and more, plus colour and manicure tips.
-date: 2026-11-18
+date: 2026-12-13
 image: >-
   /images/posts/which-nail-shape-makes-fingers-look-longer-7-flattering-styles/image.jpg
 imageAlt: >-
@@ -315,6 +315,6 @@ Choosing a **flattering** nail shape doesn't mean you have to follow every manic
 
 At **Nail Bliss**, we believe the prettiest manicure is the one that feels right for you.
 
-> Your next favourite nail shape might be simpler than you think.\\
+> Your next favourite nail shape might be simpler than you think.
 
 **Written by the Nail Bliss Editorial Team.**&#x20;
