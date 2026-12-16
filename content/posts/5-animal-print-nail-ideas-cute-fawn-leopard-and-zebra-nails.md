@@ -5,7 +5,7 @@ description: >-
   Explore 5 animal print nail ideas, from cute fawn-inspired French tips to
   classic leopard, tortoiseshell and zebra designs. Find inspiration for your
   next manicure.
-date: 2026-11-13
+date: 2026-12-15
 image: >-
   /images/posts/5-animal-print-nail-ideas-cute-fawn-leopard-and-zebra-nails/image.jpg
 imageAlt: >-
