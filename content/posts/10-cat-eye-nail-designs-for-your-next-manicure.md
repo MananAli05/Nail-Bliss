@@ -165,7 +165,7 @@ It looks like melted chocolate, warm coffee, and luxury all in one.
 
 **Pro Tip:** Ask for a strong top coat. A glossy top coat makes the cat eye shine last longer.
 
-For more seasonal inspiration, explore our "Autumn Harvest Nails – Cozy Fall Nail Idea", featuring warm autumn colors and beautiful decorative details.
+For more seasonal inspiration, explore our "[Autumn Harvest Nails – Cozy Fall Nail Idea](https://www.nailblissbs.com/nail-designs/autumn-harvest-nails-cozy-fall-nail-idea)", featuring warm autumn colors and beautiful decorative details.
 
 ## 8. Tortoise Shell Jelly cat eye Nails
 
