@@ -101,7 +101,7 @@ The **chrome** finish catches the light, so it works especially well when the re
 
 **Best For**: Parties, holidays, special occasions, and glamorous everyday manicures.
 
-If you prefer a softer pearly finish, discover our "Pink Glazed Donut Nails" for a simple and elegant chrome manicure.
+If you prefer a softer pearly finish, discover our "[Pink Glazed Donut Nails](https://www.nailblissbs.com/nail-designs/pink-glazed-donut-nails)" for a simple and elegant chrome manicure.
 
 ## 7. Pink Ombre Nails
 
