@@ -1,11 +1,12 @@
 ---
-title: 6 Expensive Looking Nail Ideas 2026
+title: '6 Expensive-Looking Nail Designs for 2026: 6 Classy Ideas'
 category: nail-designs
 description: >-
   Rich expensive nails - deep burgundy, glitter, crystal bow & quilted design.
   Save this expensive looking winter nail idea!
 date: 2026-11-13
-image: /images/posts/6-expensive-looking-nail-ideas-2026/image.png
+image: >-
+  /images/posts/6-expensive-looking-nail-designs-for-2026-6-classy-ideas/image.png
 imageAlt: >-
   Rich black berry nails with long almond nails, deep burgundy blackberry
   polish, glitter, crystal bow charm, quilted crystals, French tip, burgundy
@@ -64,7 +65,7 @@ If you have long nails, choose butterfly, pearl flower, or detailed jewel design
 
 ## 1. Burgundy Butterfly French Nails
 
-![](/images/posts/6-expensive-looking-nail-ideas-2026/IMG-20261117-WA8472.jpg)
+![](/images/posts/6-expensive-looking-nail-designs-for-2026-6-classy-ideas/IMG-20261117-WA8472.jpg)
 
 This design is soft, romantic, and very expensive looking. The base is sheer nude pink. The tips are deep burgundy rich berry French. On the nails, there are small burgundy butterflies with tiny crystals.
 
@@ -84,7 +85,7 @@ Pro Tip: Ask your nail tech to keep the butterflies small and on two nails only.
 
 ## 2. Plum Rich Berry Cat Eye Butterfly Nails
 
-![](/images/posts/6-expensive-looking-nail-ideas-2026/IMG-20261117-WA1604.jpg)
+![](/images/posts/6-expensive-looking-nail-designs-for-2026-6-classy-ideas/IMG-20261117-WA1604.jpg)
 
 This design is dark, magical, and glamorous. The base is deep plum rich berry cat eye with a soft magnetic glow. One nail has a small silver butterfly with crystals. Other nails have small star sparkles.
 
@@ -104,7 +105,7 @@ Pro Tip: Ask for a strong cat eye line in the center. A clear magnetic line make
 
 ## 3. Multi Jewel French Nails
 
-![](/images/posts/6-expensive-looking-nail-ideas-2026/293b8ba49253dc61560576f374e78dec.jpg)
+![](/images/posts/6-expensive-looking-nail-designs-for-2026-6-classy-ideas/293b8ba49253dc61560576f374e78dec.jpg)
 
 This design is colourful, festive, and full of sparkle. Each nail has a different jewel colour. One nail is burgundy, one is green, one is nude with a gold bow, one is navy blue with pearls, and one is lavender with a crystal.
 
@@ -124,7 +125,7 @@ Pro Tip: If you want a softer look, ask for fewer jewels. If you want a party lo
 
 ## 4. Teal Rich Berry Cat Eye Pearl Nails
 
-![](/images/posts/6-expensive-looking-nail-ideas-2026/7fca27b9de4dfb9d3338581691400111.jpg)
+![](/images/posts/6-expensive-looking-nail-designs-for-2026-6-classy-ideas/7fca27b9de4dfb9d3338581691400111.jpg)
 
 This design is rich, artistic, and very luxurious. The base is deep teal rich berry cat eye with a golden glow. One nail has a small gold star, one has a pearl flower, one has a pearl French curve, and one has a tiny gold bow.
 
@@ -144,7 +145,7 @@ Pro Tip: Pair this design with a pearl ring or gold bow ring. It will complete t
 
 ## 5. Tortoise Gold French Nails
 
-![](/images/posts/6-expensive-looking-nail-ideas-2026/40085e513317d8ccd63cfc8773071f77.jpg)
+![](/images/posts/6-expensive-looking-nail-designs-for-2026-6-classy-ideas/40085e513317d8ccd63cfc8773071f77.jpg)
 
 This design is chic, classy, and very trendy in the USA. The base is sheer nude with tortoise shell French tips in brown and amber. The tips are outlined with thin gold lines. Some nails have small gold flowers, stars, and crystals.
 
@@ -164,7 +165,7 @@ Pro Tip: Ask your nail tech to keep the gold lines thin. Thin gold lines look mo
 
 ## 6. Bridal Pearl Flower Nails
 
-![](/images/posts/6-expensive-looking-nail-ideas-2026/c14cb9de190c86257329de625d2908ce.jpg)
+![](/images/posts/6-expensive-looking-nail-designs-for-2026-6-classy-ideas/c14cb9de190c86257329de625d2908ce.jpg)
 
 This design is soft, dreamy, and perfect for brides. The base is sheer pink nude. The nails have small pink 3D flowers with pearl centers. There are also tiny pearls, crystals, and gold glitter all over the nails.
 
