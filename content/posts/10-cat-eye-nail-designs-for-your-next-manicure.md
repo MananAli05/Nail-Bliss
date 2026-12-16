@@ -4,7 +4,7 @@ category: nail-designs
 description: >-
   Discover 10 beautiful cat eye nail designs, including chocolate brown, olive,
   caramel, gold bows, and magnetic manicures. Find your next favorite nail look!
-date: 2026-11-14
+date: 2026-12-15
 image: /images/posts/10-cat-eye-nail-designs-for-your-next-manicure/image.png
 imageAlt: >-
   10 elegant cat eye nail designs featuring chocolate brown magnetic polish,
