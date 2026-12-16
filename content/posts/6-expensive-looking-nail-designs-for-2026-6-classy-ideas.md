@@ -31,6 +31,8 @@ At **Nail Bliss**, we love nail ideas that feel special without looking overly c
 
 **Save your favourite design, show it to your nail tech, and get ready for compliments.**
 
+If you love deep, rich colours, explore these [15 Elegant Plum Nail Ideas For 2026](https://www.nailblissbs.com/nail-designs/15-elegant-plum-nail-ideas-for-2026) for more sophisticated manicure inspiration.
+
 ## What Makes a Manicure Look Expensive?
 
 **First**, deep berry is a classic luxury colour. It is the same colour family that high end fashion brands use for bags, dresses, and lipsticks.
@@ -100,6 +102,8 @@ It is bold, mysterious, bold and glamorous. It looks stunning in evening light a
 **Nail Shape**: Long almond shape is ideal.
 
 **Pro Tip**: Ask for a strong cat eye line in the center. A clear magnetic line makes the design look more luxurious.
+
+For more creative manicure inspiration, take a look at these [6 Eye-Catching Nail Designs For Your Next Manicure](https://www.nailblissbs.com/nail-designs/6-eye-catching-nail-designs-for-your-next-manicure) featuring beautiful colours and eye-catching details.
 
 ## 3. Multi Jewel French Nails
 
@@ -181,6 +185,8 @@ It is romantic, elegant, and very feminine. It looks beautiful in wedding photos
 
 **Pro Tip**: If you are a bride, ask your nail tech to match the flower colour with your dress. Soft pink flowers match almost every bridal dress. Also 3D flowers & pearls may need salon application.&#x20;
 
+If you prefer softer and more feminine manicures, discover these [20 Gorgeous Pink Nail Ideas For A Cute Manicure](https://www.nailblissbs.com/nail-designs/20-gorgeous-pink-nail-ideas-for-a-cute-manicure-1) featuring delicate colours, pearls, flowers, and French tips.
+
 ## Best Occasions to Wear These Elegant Nail Designs
 
 **Here is a complete occasion guide.**
@@ -204,6 +210,8 @@ It is romantic, elegant, and very feminine. It looks beautiful in wedding photos
 **Family Dinner**: Design 1 Butterfly French or Design 5 Tortoise Gold French.&#x20;
 
 **Night Party**: Design 2 Cat Eye Butterfly or Design 3 Multi Jewel French.&#x20;
+
+Planning a festive manicure? Explore these [New Year Nail Designs 2027](https://www.nailblissbs.com/nail-designs/new-year-nail-designs-2027-5-glamorous-ideas-to-welcome-the-new-year) for glamorous ideas featuring sparkle, elegant colours, and party-ready details.
 
 ### **What to Wear With Expensive-Looking Nails**
 
