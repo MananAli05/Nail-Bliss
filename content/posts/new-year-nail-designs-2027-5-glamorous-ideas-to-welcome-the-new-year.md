@@ -51,7 +51,7 @@ The **firework** details create a **festive appearance** without making the enti
 
 Gold firework details look especially beautiful on **almond** and **oval** nails because their curved shape provides space for delicate patterns.
 
-If you love sparkling manicures, explore more of our glitter nail designs for additional inspiration for your next special occasion.
+If you love sparkling manicures, explore more of our [glitter nail designs](https://www.nailblissbs.com/nail-designs/15-elegant-plum-nail-ideas-for-2026) for additional inspiration for your next special occasion.
 
 ## 2. Silver Bow New Year Nails
 
@@ -72,7 +72,7 @@ The **combination** of **pink** and **silver** gives the manicure a delicate app
 
 Short **square** and **almond** nails are both lovely options for this design. Smaller bows can keep the manicure delicate and balanced.
 
-**Looking for** more soft and feminine manicure ideas? Explore our collection of pink nail designs for beautiful colour combinations and elegant nail art inspiration.
+**Looking for** more soft and feminine manicure ideas? Explore our collection of [pink nail designs](https://www.nailblissbs.com/nail-designs/20-gorgeous-pink-nail-ideas-for-a-cute-manicure-1) for beautiful colour combinations and elegant nail art inspiration.
 
 ## &#x20;3. Black and Gold Midnight Firework Nails
 
@@ -95,7 +95,7 @@ You can use black polish on only a few accent nails and keep the remaining nails
 
 **For a cleaner look**, keep the fireworks on one or two accent nails instead of decorating every nail.
 
-If you enjoy darker manicures, take a look at our black nail designs for more elegant and dramatic nail inspiration.
+If you enjoy darker manicures, take a look at our [black nail design](https://www.nailblissbs.com/nail-shapes/black-magnetic-velvet-nails-black-cat-eye-velvet-nail-design) for more elegant and dramatic nail inspiration.
 
 ## 4. Champagne Gold Glitter Nails
 
@@ -180,7 +180,7 @@ Here are a few simple habits that can help:
 * &#x20;Avoid picking or peeling off chipped polish or artificial nail enhancements.
 * &#x20;Give your natural nails a break if they become thin, sore, or damage.&#x20;
 
-&#x20;Want to keep your manicure looking fresh for longer? Read our guide on How to Make Your Nail Polish Last 10 Days for more helpful tips on maintaining your polish.
+&#x20;Want to keep your manicure looking fresh for longer? Read our guide on [How to Make Your Nail Polish Last 10 Days](https://www.nailblissbs.com/nail-care-tips/how-to-make-your-nail-polish-last-10-days-7-simple-tips-for-longer-lasting-nails) for more helpful tips on maintaining your polish.
 
 **Remember** that **nail health** is just as important as nail appearance. If you notice persistent pain, swelling, unusual discolouration, or changes in your nails, **consider consulting** a qualified **healthcare professional**.
 
