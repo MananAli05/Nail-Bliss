@@ -61,7 +61,7 @@ It looks expensive and royal. It is perfect for weddings and formal events. One 
 
 **Dress Pairing:** Plum, maroon, black, white, golden, or beige dress. Gold jewellery will complete the look.
 
-For more luxurious manicure inspiration, take a look at our "[6 Expensive Looking Nail Ideas for 2026](https://www.nailblissbs.com/nail-designs/6-expensive-looking-nail-ideas-2026)" featuring elegant details and glamorous finishes.
+For more luxurious manicure inspiration, take a look at our "[6 Expensive Looking Nail Ideas for 2026](https://www.nailblissbs.com/nail-designs/6-expensive-looking-nail-designs-for-2026-6-classy-ideas)" featuring elegant details and glamorous finishes.
 
 **Nail Shape:** Oval or almond shape works best for this design.
 
