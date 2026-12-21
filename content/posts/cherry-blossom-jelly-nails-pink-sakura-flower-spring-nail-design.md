@@ -169,7 +169,7 @@ The right color combination can make the sakura details look more balanced.
 
 For another playful pink manicure, explore our "[3D Coquette Bow Nails](https://www.nailblissbs.com/nail-art-ideas/3-d-coquette-bow-nails-cute-pink-bow-nail-idea)". If you prefer a sweeter **floral-inspired** color combination, our "[Strawberry Milk Cat Eye Nails](https://www.nailblissbs.com/nail-art-ideas/strawberry-milk-cat-eye-nails-pink-strawberry-bow-nail-design)" are also worth exploring.
 
-You can also try "[Pink Glass Butterfly Nails](https://www.nailblissbs.com/nail-art-ideas/fairy-crystal-drop-nails-lavender-butterfly-dangle-nail-design)" for another transparent pink design with delicate decorative details.
+You can also try "[Lavender Glass Butterfly Nails](https://www.nailblissbs.com/nail-art-ideas/fairy-crystal-drop-nails-lavender-butterfly-dangle-nail-design)" for another transparent lavender design with delicate decorative details.
 
 ## Final Thoughts
 
