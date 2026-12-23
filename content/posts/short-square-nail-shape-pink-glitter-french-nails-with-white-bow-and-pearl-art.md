@@ -162,7 +162,7 @@ A little maintenance can help your manicure stay attractive for longer.
 * &#x20;Avoid picking at glitter polish or lifting gel.
 * &#x20;Have gel or artificial enhancements professionally removed rather than peeling them off.
 
-For more everyday care, explore our guide to "[healthy cuticles and soft hands]([https://www.nailblissbs.com/nail-care-tips/how-to-fix-dry-cuticles-5-easy-steps-for-soft-healthy-and-beautiful-cuticles]\(https://www.nailblissbs.com/nail-care-tips/how-to-fix-dry-cuticles-5-easy-steps-for-soft-healthy-and-beautiful-cuticles\))"&#x20;
+For more everyday care, explore our guide to "[healthy cuticles and soft hands](https://www.nailblissbs.com/nail-care-tips/how-to-fix-dry-cuticles-5-easy-steps-for-soft-healthy-and-beautiful-cuticles)"&#x20;
 
 Remember that nail growth and polish wear vary from person to person. A manicure does not automatically last several weeks simply because glitter or decorations are used.
 
