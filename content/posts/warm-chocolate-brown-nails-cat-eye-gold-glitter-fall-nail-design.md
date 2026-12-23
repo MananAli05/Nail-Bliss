@@ -231,7 +231,7 @@ A little care can help keep your manicure looking neat.
 * &#x20;Follow proper removal instructions for gel polish.
 * &#x20;Never peel or scrape off gel, as this can damage your natural nails.
 
-If you like almond designs but prefer a more practical length, our "[short squoval nail shape inspiration](https://www.nailblissbs.com/nail-shapes/short-squoval-nail-shape-soft-pink-nails-with-white-leaf-gold-floral-art)" is another lovely option.
+If you like almond designs but prefer a more practical length, our "[short squoval nail shape inspiration](https://www.nailblissbs.com/nail-shapes/short-squoval-nail-shape-soft-pink-nails-with-white-leaf-and-gold-floral-art)" is another lovely option.
 
 ## Final Thoughts
 
