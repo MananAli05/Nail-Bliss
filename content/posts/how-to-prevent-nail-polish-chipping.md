@@ -106,3 +106,5 @@ Regular **nail polish** and **gel polish** have different **application** and **
 A **longer-lasting** manicure starts with clean, dry nails, a suitable base coat, thin polish layers, and a protective top coat. Everyday habits also matter, especially when washing dishes, cleaning, or using your hands frequently. Try these **steps** with your next manicure and **find the routine that works best for your nails**. With proper application and care, you can help reduce early chipping and keep your polish looking fresh for longer.
 
 Want a pretty design to try these steps on? Our [coquette bow nail art tutorial](/nail-care-tips/coquette-bow-nail-art-tutorial) is the perfect place to start. And if you're choosing a new shape, see the [best nail shapes for short fingers](/nail-care-tips/best-nail-shapes-for-short-fingers).
+
+**By** **Nail Bliss** **Editorial**
