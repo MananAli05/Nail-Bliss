@@ -181,4 +181,6 @@ A salon-style manicure doesn't have to be complicated. Clean nails, a thin base 
 
 From all of us at **Nail Bliss**, here's to enjoying beautiful nails without making your routine harder than it needs to be.
 
-*This article is for general nail-care information and inspiration. If you experience persistent nail pain, unusual discoloration, or nail changes, consult a qualified healthcare professional.*\\
+*This article is for general nail-care information and inspiration. If you experience persistent nail pain, unusual discoloration, or nail changes, consult a qualified healthcare professional.*
+
+**By Nail Bliss Editorial**
