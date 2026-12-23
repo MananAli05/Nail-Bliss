@@ -214,4 +214,6 @@ At **Nail Bliss**, we love beautiful nail art, but healthy natural nails deserve
 
 Start with one habit today, give your nails time, and remember that gentle, consistent care is better than trying every nail hack you see online.
 
-**Disclaimer**: This article provides general nail care information and is not a substitute for medical advice. Consult a qualified healthcare professional about persistent nail changes, pain, or suspected infection.\\
+**Disclaimer**: This article provides general nail care information and is not a substitute for medical advice. Consult a qualified healthcare professional about persistent nail changes, pain, or suspected infection.
+
+**By Nail Bliss Editorial**
