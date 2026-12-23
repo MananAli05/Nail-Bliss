@@ -358,4 +358,6 @@ If a hangnail becomes increasingly painful, swollen, or infected, do not ignore 
 
 **Disclaimer**
 
-This article provides general nail-care information and is not a substitute for medical advice, diagnosis, or treatment. Consult a qualified healthcare professional if you experience persistent pain, swelling, infection, or unexplained skin changes.\\
+This article provides general nail-care information and is not a substitute for medical advice, diagnosis, or treatment. Consult a qualified healthcare professional if you experience persistent pain, swelling, infection, or unexplained skin changes.
+
+**By Nail Bliss Editorial**
