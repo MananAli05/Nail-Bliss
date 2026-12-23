@@ -26,7 +26,7 @@ If your cuticles look rough, your hands feel dry after frequent washing, or you 
 
 However, it is important to understand what coconut oil can and cannot do. It can help condition dry skin around the nails, but there is limited evidence that it directly strengthens the nail plate, speeds up nail growth or treats nail infections.
 
-In this guide, you will learn about coconut oil's possible benefits for nail care, four simple ways to use it, precautions to follow and answers to common questions.
+**In this guide**, you will learn about coconut oil's possible benefits for nail care, four simple ways to use it, precautions to follow and answers to common questions.
 
 ## What Is Coconut Oil?
 
@@ -167,15 +167,11 @@ If you plan to apply fresh nail polish, remove oil from the nail plate first. Po
 
 You can use coconut oil as part of a basic hand care routine.
 
-1\. Wash your hands with mild soap.
-
-2\. Dry your hands gently.
-
-3\. Apply a small amount of coconut oil to dry areas around the nails.
-
-4\. Massage gently.
-
-5\. Use hand cream if additional moisture is needed.
+1. &#x20;Wash your hands with mild soap.
+2. &#x20;Dry your hands gently.
+3. &#x20;Apply a small amount of coconut oil to dry areas around the nails.
+4. &#x20;Massage gently.
+5. &#x20;Use hand cream if additional moisture is needed.
 
 Avoid applying oil to broken, irritated or infected skin.
 
@@ -288,10 +284,6 @@ However, it is not a miracle solution for weak nails, slow nail growth or fungal
 
 Whether you prefer natural nails, French manicures or detailed nail art, taking care of your hands can help your manicure look neat and well-maintained.
 
-### Further Reading
+**Disclaimer**: This article is for general educational purposes only and is not a substitute for medical advice, diagnosis or treatment. If you experience persistent nail discoloration, pain, swelling, irritation or suspected infection, consult a qualified healthcare professional.
 
-* &#x20;"American Academy of Dermatology: Manicure and Pedicure Safety" ([https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety](https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety))
-* &#x20;"American Academy of Dermatology: How to Trim Your Nails" ([https://www.aad.org/public/everyday-care/nail-care-secrets/basics/how-to-trim-nails](https://www.aad.org/public/everyday-care/nail-care-secrets/basics/how-to-trim-nails))
-* &#x20;"American Academy of Dermatology: Nail Fungus Diagnosis and Treatment" ([https://www.aad.org/public/diseases/a-z/nail-fungus-treatment](https://www.aad.org/public/diseases/a-z/nail-fungus-treatment))
-
-**Disclaimer**: This article is for general educational purposes only and is not a substitute for medical advice, diagnosis or treatment. If you experience persistent nail discoloration, pain, swelling, irritation or suspected infection, consult a qualified healthcare professional.\\
+**By Nail Bliss Editorial**
