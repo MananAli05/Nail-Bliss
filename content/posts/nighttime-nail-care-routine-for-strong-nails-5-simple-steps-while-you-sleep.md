@@ -24,10 +24,6 @@ featured: false
 
 Do your nails look fine one day but start breaking a few days later? Dry cuticles, peeling edges, and little splits can make it hard to keep your nails looking neat.
 
-The problem isn't always your nail polish. Sometimes, your everyday habits need a little attention.
-
-Taking care of your nails before bed is an easy way to keep them moisturized and protect them from further damage. You don't need a shelf full of beauty products either.
-
 Here are five simple nighttime nail care steps you can try at home, even if you have a busy routine.
 
 ## Why Is Nighttime a Good Time for Nail Care?
@@ -134,7 +130,7 @@ Gel polish and acrylics can leave natural nails damaged, especially when removed
 
 Avoid pulling enhancements off yourself. Follow safe removal instructions and give damaged nails time to grow out.
 
-If you're interested in recovery tips, read our guide on How to Care for Nails After Acrylics: 7 Steps to Repair Strong, Healthy Nails.
+If you're interested in recovery tips, read our guide on [How to Care for Nails After Acrylics: 7 Steps to Repair Strong, Healthy Nails](https://www.nailblissbs.com/nail-care-tips/how-to-care-for-nails-after-acrylics-7-steps-to-repair-strong-healthy-nails).
 
 ### Eat a Balanced Diet
 
