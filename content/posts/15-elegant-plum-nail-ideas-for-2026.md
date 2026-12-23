@@ -297,4 +297,4 @@ If you are unsure which shade to choose, compare a few polish samples in natural
 
 *Save your favourite idea and show it to your nail artist before your next appointment.*
 
-**Written by the Nail Bliss Editorial Team**.&#x20;
+**By Nail Bliss Editorial**.&#x20;
