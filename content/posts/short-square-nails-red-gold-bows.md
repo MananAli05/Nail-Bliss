@@ -39,7 +39,7 @@ Short square nails have straight sides and a flat tip. Their clean shape makes t
 * &#x20;**Versatile styling**: Square nails work beautifully with French tips, glitter, charms and solid colors.
 * &#x20;**Great for natural nails**: You don't need long extensions to enjoy this manicure.
 
-If you prefer softer corners without losing the square appearance, try "[short squoval nail shapes](https://www.nailblissbs.com/nail-shapes/short-squoval-nail-shape-soft-pink-nails-with-white-leaf-gold-floral-art)" . They're a lovely alternative for anyone who finds sharp square corners uncomfortable.
+If you prefer softer corners without losing the square appearance, try "[short squoval nail shapes](https://www.nailblissbs.com/nail-shapes/short-squoval-nail-shape-soft-pink-nails-with-white-leaf-and-gold-floral-art)" . They're a lovely alternative for anyone who finds sharp square corners uncomfortable.
 
 ## How to File Short Square Nails
 
