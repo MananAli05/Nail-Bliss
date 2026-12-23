@@ -274,4 +274,8 @@ There is no single hand cream that works perfectly for everyone. Pay attention t
 
 For more simple nail-care advice, read our guide: "[coconut oil for nails, nail care benefits uses and safe tips]([https://www.nailblissbs.com/nail-care-tips/coconut-oil-for-nail-care-benefits-uses-and-safe-tips]\(https://www.nailblissbs.com/nail-care-tips/coconut-oil-for-nail-care-benefits-uses-and-safe-tips\))" &#x20;
 
-**Disclaimer**: This article is for general skincare and nail-care information only. Product formulas and availability may vary. It is not medical advice. Consult a qualified healthcare professional if you have persistent skin irritation, painful cracks, or signs of infection.\\
+**Disclaimer**: This article is for general skincare and nail-care information only. Product formulas and availability may vary. It is not medical advice. Consult a qualified healthcare professional if you have persistent skin irritation, painful cracks, or signs of infection.
+
+
+
+**By** **Nail Bliss Editorial**
