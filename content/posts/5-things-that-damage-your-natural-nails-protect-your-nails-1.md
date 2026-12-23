@@ -169,4 +169,6 @@ At **Nail Bliss**, we love nail designs just as much as healthy natural nails, a
 
 **Save** these tips for your next manicure and give your **natural nails** a little extra **care** this week.
 
-**Disclaimer**: This article is for general nail care information and isn't a substitute for professional medical advice. Consult a qualified healthcare professional about persistent nail problems.\\
+**Disclaimer**: This article is for general nail care information and isn't a substitute for professional medical advice. Consult a qualified healthcare professional about persistent nail problems.
+
+**By Nail Bliss Editorial**
