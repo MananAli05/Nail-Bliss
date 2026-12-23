@@ -141,7 +141,7 @@ You don't always need to remove your entire manicure when something goes wrong.
 * &#x20;Visible streaks: Allow the layer to settle and apply another thin coat if the formula permits.
 * &#x20;Bubbles: Avoid adding more polish over the bubbles. Let the manicure dry, then correct the affected nail if necessary.
 
-For more help with everyday polish wear, read our guide on "[preventing nail polish from chipping](https://www.nailblissbs.com/nail-care-tips/how-to-prevent-nail-polish-from-chipping-7-steps-that-actually-work)"&#x20;
+For more help with everyday polish wear, read our guide on "[preventing nail polish from chipping](https://www.nailblissbs.com/nail-care-tips/how-to-prevent-nail-polish-chipping)"&#x20;
 
 ## Beginner-Friendly Nail Polish Colors
 
