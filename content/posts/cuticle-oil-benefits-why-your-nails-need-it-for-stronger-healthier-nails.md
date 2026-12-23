@@ -152,3 +152,5 @@ You don’t need an expensive routine—consistent, gentle care is often the mos
 &#x20;**Also try our related Nail Care Guide:**
 
 * &#x20;[How to Fix Dry Cuticles: 5 Easy Steps for Soft, Healthy & Beautiful cuticles](https://www.nailblissbs.com/nail-care-tips/how-to-fix-dry-cuticles-5-easy-steps-for-soft-healthy-and-beautiful-cuticles)
+
+**By Nail Bliss Editorial**
