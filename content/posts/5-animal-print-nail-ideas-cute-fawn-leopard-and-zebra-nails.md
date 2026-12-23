@@ -208,4 +208,4 @@ Animal print nails offer plenty of ways to make your manicure more interesting. 
 
 Choose a pattern, color combination and nail shape that suit your personal taste. For more manicure inspiration, explore our [6 Eye-Catching Nail Designs For Your Next Manicure](https://www.nailblissbs.com/nail-designs/6-eye-catching-nail-designs-for-your-next-manicure).
 
-**By Nail Bliss**
+**By Nail Bliss Editorial**
