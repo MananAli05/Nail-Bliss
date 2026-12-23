@@ -219,4 +219,6 @@ At **Nail Bliss**, we love a glossy manicure—but healthy-looking nails don't h
 
 Choose gentle care, avoid aggressive surface treatments, and enjoy your natural nails as they are.
 
-*This article provides general nail-care information and is not a substitute for medical advice. Consult a healthcare professional about persistent, painful, or unusual nail changes.*\\
+*This article provides general nail-care information and is not a substitute for medical advice. Consult a healthcare professional about persistent, painful, or unusual nail changes.*
+
+**By** **Nail Bliss Editorial**
