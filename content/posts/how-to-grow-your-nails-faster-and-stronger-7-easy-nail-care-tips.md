@@ -217,4 +217,8 @@ Moisturize your cuticles, eat balanced meals, file gently, and protect your nail
 
 At **Nail Bliss**, we believe beautiful nails start with gentle care, realistic expectations, and simple habits you can actually stick to.
 
-**Healthy nails don't need a complicated routine—just a little care every day.\\**&#xA;
+**Healthy nails don't need a complicated routine—just a little care every day.**
+
+**By Nail Bliss Editorial**
+
+&#x20;
