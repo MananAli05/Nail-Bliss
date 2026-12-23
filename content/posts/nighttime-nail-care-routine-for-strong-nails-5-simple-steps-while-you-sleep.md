@@ -222,4 +222,6 @@ Related Reading: "[How to Make Your Nail Polish Last 10 Days: 7 Simple Tips for 
 
 You may also like: [How to Fix Dry Cuticles: 5 Easy Steps for Soft, Healthy & Beautiful Cuticles](https://www.nailblissbs.com/nail-care-tips/how-to-fix-dry-cuticles-5-easy-steps-for-soft-healthy-and-beautiful-cuticles)
 
-**Disclaimer**: This article is for general nail care information only and is not medical advice. If you experience persistent nail pain, swelling, discoloration, or unusual changes, consult a dermatologist or healthcare professional.\\
+**Disclaimer**: This article is for general nail care information only and is not medical advice. If you experience persistent nail pain, swelling, discoloration, or unusual changes, consult a dermatologist or healthcare professional.
+
+**By** **Nail Bliss Editorial**
