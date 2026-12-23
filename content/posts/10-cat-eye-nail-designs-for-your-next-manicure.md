@@ -296,10 +296,10 @@ Yes. You can create simple designs using magnetic gel polish and a suitable magn
 
 **Brown cat eye nails** are a beautiful combination of rich color and reflective shine. Whether you prefer simple olive shades, glossy chocolate polish, or glamorous gold details, there is a design for every style.
 
-If you want even more manicure inspiration, explore \[6 [Eye-Catching Nail Designs For Your Next Manicure](https://www.nailblissbs.com/nail-designs/6-eye-catching-nail-designs-for-your-next-manicure)].
+If you want even more manicure inspiration, explore our [Eye-Catching Nail Designs For Your Next Manicure](https://www.nailblissbs.com/nail-designs/6-eye-catching-nail-designs-for-your-next-manicure).
 
 *Choose your favorite, save the inspiration, and show it to your nail technician before your next manicure!*
 
-> **By Nail Bliss**
+> **By Nail Bliss Editorial**
 
 **Nail Bliss shares beautiful nail designs, creative manicure ideas, nail shapes, and simple nail care tips.**
