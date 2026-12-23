@@ -339,4 +339,6 @@ Healthy nail care starts with gentle daily habits and knowing when to seek profe
 
 For more nail-care guidance, read our related article: "[Coconut Oil for Nail Care: Benefits and Tips for Strong, Healthy Nails]([https://www.nailblissbs.com/nail-care-tips/coconut-oil-for-nail-care-benefits-uses-and-safe-tips]\(https://www.nailblissbs.com/nail-care-tips/coconut-oil-for-nail-care-benefits-uses-and-safe-tips\))"&#x20;
 
-**Disclaimer**: This article is for general nail-care information only and is not medical advice. Nail changes can have several possible causes. Consult a qualified healthcare professional or dermatologist for persistent, painful, or unexplained nail problems.\\
+**Disclaimer**: This article is for general nail-care information only and is not medical advice. Nail changes can have several possible causes. Consult a qualified healthcare professional or dermatologist for persistent, painful, or unexplained nail problems.
+
+**By Nail Bliss Editorial**
