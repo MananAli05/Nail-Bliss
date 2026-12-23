@@ -174,4 +174,6 @@ Try keeping hand cream beside your bed and cuticle oil near your favorite manicu
 
 At **Nail Bliss**, we believe beautiful nails start with healthy habits—and taking care of the skin around your nails is a lovely place to begin.
 
-**Be gentle with your cuticles, keep them moisturized, and give them time to heal.**\\
+**Be gentle with your cuticles, keep them moisturized, and give them time to heal.**
+
+**By** **Nail Bliss Editorial**
