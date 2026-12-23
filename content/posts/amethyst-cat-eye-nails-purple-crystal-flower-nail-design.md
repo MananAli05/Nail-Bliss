@@ -185,4 +185,6 @@ The magnetic effect gives the manicure depth, while the flower and silver accent
 
 At **Nail Bliss**, we love how this design can be adjusted to suit different styles. Keep the crystals and pearls for a detailed manicure or choose a simple purple cat eye finish for something understated.
 
-*Either way, it's a beautiful choice for anyone who enjoys elegant purple nail art with a little sparkle.*\\
+*Either way, it's a beautiful choice for anyone who enjoys elegant purple nail art with a little sparkle.*
+
+**By Nail Bliss Editorial**
