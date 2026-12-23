@@ -142,3 +142,5 @@ If you enjoy **changing** your **manicure** **frequently**, simple designs and r
 ## The bottom line
 
 Pick one of these four nail art ideas for your next manicure, and build in a couple of the healthy-nail habits above. Your nails will look prettier *and* grow stronger. Healthy nails are always in style!
+
+**By Nail Bliss Editorial**
