@@ -177,4 +177,6 @@ Whether you choose long almond nails, short oval tips, or a minimal version with
 
 **Save this manicure for your next salon appointment**, or use the simple steps above to create your own autumn-inspired look at home.
 
-For more inspiration, explore **Nail Bliss** and discover additional nail designs, seasonal colors, and manicure ideas.\\
+For more inspiration, explore **Nail Bliss** and discover additional nail designs, seasonal colors, and manicure ideas.
+
+**By** **Nail Bliss Editorial**
