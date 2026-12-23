@@ -114,3 +114,5 @@ Give your **finished manicure** enough time to dry before **returning** to your 
 **Coquette bow nails** are a lovely way to give a **classic French manicure a soft, romantic update**. With a little nail preparation, neat French tips, and delicate bow details, you can **create this look at home** using simple tools. Start with a small accent design if you are a **beginner**, then experiment with different colors and decorations as your confidence grows. **Choose the version** that **suits** your **nails** and **personal style.**
 
 Want them to last? Read our guide on [how to prevent nail polish from chipping](/nail-care-tips/how-to-prevent-nail-polish-chipping). Not sure which shape to choose? See the [best nail shapes for short fingers](/nail-care-tips/best-nail-shapes-for-short-fingers).
+
+**By** **Nail Bliss** **Editorial**
