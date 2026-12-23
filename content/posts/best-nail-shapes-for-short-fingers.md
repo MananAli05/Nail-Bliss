@@ -118,3 +118,5 @@ Short fingers can look beautiful with many different nail shapes. **Almond** and
 > &#x20;The best manicure is one that makes you feel confident and comfortable.
 
 Once you've picked your shape, learn [how to stop your polish from chipping](/nail-care-tips/how-to-prevent-nail-polish-chipping), or try our dreamy [coquette bow nail art](/nail-care-tips/coquette-bow-nail-art-tutorial) on almond nails.
+
+**By** **Nail Bliss Editorial**
