@@ -256,8 +256,10 @@ Whether you love natural nails or enjoy experimenting with beautiful manicures, 
 
 For additional dermatologist-reviewed guidance, see:
 
-* &#x20;American Academy of Dermatology: "11 Dermatologists' Tips for Healthy Nails" ([https://www.aad.org/public/everyday-care/nail-care-secrets/basics/healthy-nail-tips](https://www.aad.org/public/everyday-care/nail-care-secrets/basics/healthy-nail-tips))
-* &#x20;American Academy of Dermatology: "How to Trim Your Nails" ([https://www.aad.org/public/everyday-care/nail-care-secrets/basics/how-to-trim-nails](https://www.aad.org/public/everyday-care/nail-care-secrets/basics/how-to-trim-nails))
-* &#x20;American Academy of Dermatology: "Manicure and Pedicure Safety" ([https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety](https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety))
+* &#x20;American Academy of Dermatology: "[11 Dermatologists' Tips for Healthy Nails](<- [https://www.aad.org/public/everyday-care/nail-care-secrets/basics/healthy-nail-tips](https://www.aad.org/public/everyday-care/nail-care-secrets/basics/healthy-nail-tips)>)"&#x20;
+* &#x20;American Academy of Dermatology: "[How to Trim Your Nails](<- [https://www.aad.org/public/everyday-care/nail-care-secrets/basics/how-to-trim-nails](https://www.aad.org/public/everyday-care/nail-care-secrets/basics/how-to-trim-nails)>)"&#x20;
+* &#x20;American Academy of Dermatology: "[Manicure and Pedicure Safety](<- [https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety](https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety)>)"&#x20;
 
-**Disclaimer**: This article is for general educational purposes only and is not a substitute for medical advice, diagnosis or treatment. If you experience persistent nail pain, swelling, infection, unusual discoloration or changes in nail shape, consult a qualified healthcare professional.\\
+**Disclaimer**: This article is for general educational purposes only and is not a substitute for medical advice, diagnosis or treatment. If you experience persistent nail pain, swelling, infection, unusual discoloration or changes in nail shape, consult a qualified healthcare professional.
+
+**By Nail Bliss Editorial**
