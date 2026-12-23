@@ -173,4 +173,6 @@ Nails can look discouraging after acrylic removal, especially when they're thin 
 
 Give your natural nails time to grow, and don't rush into another enhancement if they're still uncomfortable.
 
-**Disclaimer**: This article is for general nail-care information only and is not medical advice. Consult a healthcare professional for persistent pain, swelling, infection symptoms, or unexplained nail changes.\\
+**Disclaimer**: This article is for general nail-care information only and is not medical advice. Consult a healthcare professional for persistent pain, swelling, infection symptoms, or unexplained nail changes.
+
+**By** **Nail Bliss Editorial**
