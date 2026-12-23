@@ -116,4 +116,6 @@ Healthy-looking nails are supported by simple, consistent habits. Moisturizing, 
 
 Rather than relying on quick fixes, focus on protecting your natural nails as they grow.
 
-**Disclaimer**: This article provides general information and is not a substitute for personalized medical advice. Seek professional guidance for persistent nail problems or suspected nutritional deficiencies.\\
+**Disclaimer**: This article provides general information and is not a substitute for personalized medical advice. Seek professional guidance for persistent nail problems or suspected nutritional deficiencies.
+
+**By** **Nail Bliss Editorial**
