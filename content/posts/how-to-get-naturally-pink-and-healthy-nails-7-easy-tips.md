@@ -299,4 +299,6 @@ Save this guide for your next natural nail-care day, and revisit it whenever you
 
 * &#x20;"[**How to Care for Nails After Acrylics: 7 Steps to Repair Strong, Healthy Nails**](https://www.nailblissbs.com/nail-care-tips/how-to-care-for-nails-after-acrylics-7-steps-to-repair-strong-healthy-nails)"&#x20;
 
-Explore more Nail Bliss nail-care guides for gentle routines, healthy nail habits and everyday manicure inspiration.\\
+Explore more Nail Bliss nail-care guides for gentle routines, healthy nail habits and everyday manicure inspiration.
+
+**By Nail Bliss Editorial**
