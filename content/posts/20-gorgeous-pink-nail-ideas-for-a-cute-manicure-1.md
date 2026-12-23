@@ -344,4 +344,4 @@ Whether you prefer a minimal everyday manicure or a detailed design for a specia
 
 **Choose your favourite design**, **save it** for your next nail appointment, and customize the colours and details to match your personal style.
 
-**Written by the Nail Bliss Editorial Team**.&#x20;
+&#x20;**By Nail Bliss Editorial.**&#x20;
